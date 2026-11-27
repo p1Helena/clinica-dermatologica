@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Conheça a Lumiè, clínica de dermatologia com foco em cuidados com a pele, tratamentos dermatológicos, saúde capilar e produtos de skincare.">
+    <title>Lumiè | Clínica de Dermatologia</title>
+    <link rel="icon" href="data:,">
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
-    <!-- fontes --->
+    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
@@ -16,14 +18,20 @@
     <link rel="stylesheet" href="main.css"> 
 </head>
 <body>
-    <header class="navbar navbar-expand-lg sticky-top" id="cabecalho">
+    <header class="navbar navbar-expand-lg sticky-top p-4" id="cabecalho">
         <div class="container">
             <h1 class="navbar-brand m-0 section-title">Lumiè</h1>
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu-navegacao"
+                aria-controls="menu-navegacao"
+                aria-expanded="false"
+                aria-label="Abrir menu de navegação">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
-                <ul class="nav nav-pills d-block d-md-flex">
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao" aria-label="Navegação principal">
+                <ul class="nav nav-pills d-block d-md-flex gap-3">
                     <li class="nav-item fw-bold">
                         <a href="#sobre-a-clinica" class="nav-link">
                             <i class="bi bi-house-door me-1"></i>
@@ -59,56 +67,67 @@
         </div>
     </header>
     
-    <div data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-smooth-scroll="true">
+    <main data-bs-spy="scroll" data-bs-target="#cabecalho" data-bs-smooth-scroll="true">
         <section id="sobre-a-clinica">
             <div class="carousel slide" data-bs-ride="carousel" id="carousel">
                 <div class="carousel-inner">
                     <div class="carousel-item active" data-bs-interval="3000">
-                        <img src="images/carousel/recepção.png" alt="Recepção">
+                        <img src="images-webp/carousel/recepção.webp" alt="Recepção da clínica" fetchpriority="high">
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="images/carousel/sala de espera.png" alt="Sala de espera">
+                        <img src="images-webp/carousel/sala de espera.webp" alt="Sala de espera">
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="images/carousel/consultorio 1.png" alt="Consultorio 1">
+                        <img src="images-webp/carousel/consultorio 1.webp" alt="Consultório 1" loading="lazy">
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="images/carousel/consultorio 2.png" alt="Consultorio 2">
+                        <img src="images-webp/carousel/consultorio 2.webp" alt="Consultório 2" loading="lazy">
                     </div>
                     <div class="carousel-item" data-bs-interval="3000">
-                        <img src="images/carousel/sala de tratamento.png" alt="Sala de tratamento">
+                        <img src="images-webp/carousel/sala de tratamento.webp" alt="Sala de tratamento" loading="lazy">
                     </div>
                 </div>
-                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon"></span>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev" aria-label="Imagem anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
-                
-                    <span class="carousel-control-next-icon"></span>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next" aria-label="Próxima imagem">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 </button>
                 <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active"></button>
-                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
-                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
-                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="3"></button>
-                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="4"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Recepção"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="1" aria-label="Sala de espera"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="2" aria-label="Consultório 1"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="3" aria-label="Consultório 2"></button>
+                    <button type="button" data-bs-target="#carousel" data-bs-slide-to="4" aria-label="Sala de tratamento"></button>
                 </div>
             </div>
             <div class="pt-5 pb-5">
                 <div class="container">
                     <div class="row">
                         <div class="col-md-5">
-                            <img src="images/loja entrada.png" class="d-block w-100 rounded" alt="Entrada da loja">
+                            <img src="images-webp/loja entrada.webp" class="d-block w-100 rounded" alt="Entrada da clínica" loading="lazy">
                         </div>
                         <div class="col-md-7 mt-3 mt-md-0">
-                            <h2 class="section-title"><span class="text-white">Sobre </span><span class="text-colored">a clínica</span></h2>
+                            <h2 class="section-title">
+                                <span class="text-colored">Sobre a clínica</span>
+                            </h2>
                             <p>
-                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget aliquam nisl nunc eu nunc. Sed euismod, nunc ut laoreet tincidunt, nunc nisl aliquam nunc, eget aliquam nisl nunc eu nunc.
+                                A Lumiè nasce do propósito de unir saúde, beleza e
+                                bem-estar em uma experiência de cuidado individualizado.
+                                Nossa proposta combina dermatologia clínica, tecnologia
+                                e tratamentos estéticos, valorizando a beleza natural
+                                e respeitando as particularidades de cada pele.
+                            </p>
+                            <p>
+                                Em um ambiente acolhedor e sofisticado, acreditamos
+                                que cuidar da pele é também uma forma de promover
+                                qualidade de vida, autoestima e confiança.
                             </p>
                             <ul>
-                                <li>Item 1</li>
-                                <li>Item 2</li>
-                                <li>Item 3</li>
+                                <li>Atendimento humanizado e personalizado.</li>
+                                <li>Cuidado integrado com a pele e a saúde capilar.</li>
+                                <li>Tecnologia e atenção às necessidades individuais.</li>
                             </ul>
                         </div>
                     </div>
@@ -122,33 +141,33 @@
                 </div>
                 <div class="row mt-4">
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/exames/atendimento médico.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/exames/atendimento médico.webp" alt="Consulta dermatológica" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Consulta dermatológica
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Avaliação individualizada da saúde da pele, dos cabelos e das unhas, com foco na prevenção, identificação de alterações dermatológicas e orientação de cuidados adequados às necessidades de cada paciente.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/exames/análise de pele com tecnologia.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/exames/análise de pele com tecnologia.webp" alt="Análise de pele com tecnologia de ponta" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Análise de pele com tecnologia de ponta
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Avaliação das características da pele com auxílio de recursos tecnológicos, permitindo observar aspectos como textura, oleosidade, manchas e sinais de envelhecimento para orientar um plano de cuidados personalizado.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/exames/análise de cabelo e coro cabeludo.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/exames/análise de cabelo e coro cabeludo.webp" alt="Análise do cabelo e do couro cabeludo" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Análise do cabelo e do couro cabeludo
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Investigação das condições dos fios e do couro cabeludo, considerando alterações como queda capilar, oleosidade, descamação e sensibilidade, para orientar cuidados e possíveis tratamentos.
                         </p>
                     </div>
                 </div>
@@ -161,63 +180,63 @@
                 </div>
                 <div class="row mt-4">
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/microagulhamento - skin booster.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/microagulhamento - skin booster.webp" alt="Microagulhamento" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Microagulhamento
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Procedimento que estimula os mecanismos naturais de renovação da pele e a produção de colágeno, podendo contribuir para a melhora da textura, das cicatrizes de acne e das linhas finas, conforme avaliação individual.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/depilação a lazer.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/depilação a lazer.webp" alt="Depilação a laser" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
-                            Depilação a lazer
+                            Depilação a laser
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Tratamento que utiliza energia luminosa para promover a redução progressiva dos pelos, considerando as características da pele e dos fios para proporcionar uma abordagem individualizada.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/led terapia.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/led terapia.webp" alt="Terapia de LED" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Terapia de LED
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Tecnologia não invasiva que utiliza diferentes comprimentos de onda de luz como recurso complementar em protocolos dermatológicos, de acordo com as necessidades e condições da pele.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/aplicação de colageno.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/aplicação de colageno.webp" alt="Aplicação de colágeno" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
-                            Aplicação de colageno
+                            Aplicação de colágeno
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Protocolos voltados à qualidade, firmeza e elasticidade da pele, com técnicas e substâncias selecionadas conforme avaliação dermatológica e os objetivos individuais de tratamento.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/aplicação de botox.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/aplicação de botox.webp" alt="Aplicação de botox" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
-                            Aplicação de botox
+                            Aplicação de toxina botulínica
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Procedimento que atua temporariamente na atividade muscular, podendo suavizar linhas de expressão e contribuir para uma aparência equilibrada, respeitando a naturalidade dos traços faciais.
                         </p>
                     </div>
                     <div class="col-12 col-md-6 col-xl-4">
-                        <img src="images/tratamentos/tratamento capilar.png" alt="" class="d-block w-100 rounded mb-2">
+                        <img src="images-webp/tratamentos/tratamento capilar.webp" alt="Tratamento capilar" class="d-block w-100 rounded mb-2" loading="lazy">
                         <h3 class="section-title text-colored fs-3">
                             <i class="bi bi-prescription"></i>
                             Tratamento capilar
                         </h3>
                         <p>
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Vero officiis, eaque sapiente natus cupiditate deserunt saepe sunt voluptate illum deleniti voluptas quas blanditiis, quos animi labore atque? Ab, tempora aut.
+                            Cuidados direcionados à saúde dos fios e do couro cabeludo, com protocolos definidos a partir da avaliação das possíveis causas da queda capilar e de outras alterações dermatológicas.
                         </p>
                     </div>
                 </div>
@@ -230,12 +249,15 @@
                         <span class="text-colored">Loja</span>
                     </h2>
                     <p class="text-center">
-                        Produtos que temos disponíveis em nossa loja física
+                        Descubra uma seleção de produtos para cuidados
+                        diários com a pele e os cabelos. Conheça opções
+                        de limpeza, hidratação e cuidados específicos
+                        para complementar sua rotina de skincare.
                     </p>
                 </div>
                 <div class="row">
                     <aside class="col-md-2">
-                        <nav class="nav nav-pills flex-column nav-loja">
+                        <nav class="nav nav-pills flex-column nav-loja gap-2">
                             <button type="button" data-bs-toggle="tab" data-bs-target="#limpeza" class="fw-bold text-start nav-link text-colored active">Limpeza</button>
                             <button type="button" data-bs-toggle="tab" data-bs-target="#cremes-faciais" class="fw-bold text-start nav-link text-colored">Cremes Faciais</button>
                             <button type="button" data-bs-toggle="tab" data-bs-target="#clareador" class="fw-bold text-start nav-link text-colored">Clareador de Manchas</button>
@@ -248,22 +270,22 @@
                             <div class="tab-pane active" id="limpeza">
                                 <div class="row">
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Kit Skin Limpeza Facial Óleo-espuma.jpg" alt="Kit Skin1004 Madagascar Centella Limpeza Facial Óleo+espuma" />
-                                        <h5 class="text-colored fw-bold mt-2">Kit Skin1004 Madagascar Centella Limpeza Facial Óleo+espuma</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Kit Skin Limpeza Facial Óleo-espuma.webp" alt="Kit Skin1004 Madagascar Centella Limpeza Facial Óleo+espuma" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Kit Skin1004 Madagascar Centella Limpeza Facial Óleo+espuma</h3>
                                         <p>
-                                            O Kit Madagascar Centrella da SKIN1004 combina dois produtos para uma rotina de limpeza facial eficiente e delicada: Light Cleansing Oil e Ampoule Foam.
+                                            O Kit Madagascar Centella da SKIN1004 combina dois produtos para uma rotina de limpeza facial eficiente e delicada: Light Cleansing Oil e Ampoule Foam.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Kit Travek 5 Produtos mini.jpg" alt="Kit Travel 5 Produtos Mini SKIN1004 Madagascar Centella Skincare Coreano"/>
-                                        <h5 class="text-colored fw-bold mt-2">Kit Travel 5 Produtos Mini SKIN1004 Madagascar Centella Skincare Coreano</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Kit Travek 5 Produtos mini.webp" alt="Kit Travel 5 Produtos Mini SKIN1004 Madagascar Centella Skincare Coreano" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Kit Travel 5 Produtos Mini SKIN1004 Madagascar Centella Skincare Coreano</h3>
                                         <p>
                                             SKIN1004 Madagascar Centella Travel Kit é um kit completo de cuidados faciais com 5 produtos  em tamanho mini. CONTEÚDO DO KIT: 1 Centella Light Cleansing Oil, 1 Centella Ampoule Foam, 1 Centella Toning Toner, 1 Centella Ampoule e 1 Centella Soothing Cream.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Kit Dupla Limpeza Heartleaf Óleo e Espuma- Anua.jpg" alt="Kit Dupla Limpeza Heartleaf Óleo + Espuma | Anua" />
-                                        <h5 class="text-colored fw-bold mt-2">Kit Dupla Limpeza Heartleaf Óleo + Espuma | Anua</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Kit Dupla Limpeza Heartleaf Óleo e Espuma- Anua.webp" alt="Kit Dupla Limpeza Heartleaf Óleo + Espuma | Anua" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Kit Dupla Limpeza Heartleaf Óleo + Espuma | Anua</h3>
                                         <p>
                                             Dupla Limpeza Completa
                                             Óleo e espuma trabalham juntos para remover maquiagem, protetor solar e impurezas em duas etapas. 
@@ -271,22 +293,23 @@
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Kit Skincare simples e perfeito.png" alt="Kit Skincare simples e perfeito"/>
-                                        <h5 class="text-colored fw-bold mt-2">Kit Skincare simples e perfeito</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Kit Skincare simples e perfeito.webp" alt="Kit Skincare simples e perfeito" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Kit Skincare simples e perfeito</h3>
                                         <p>
                                             Kit básico de cuidados com a pele, contém 1 face wash + 1 Cleansing Oil + 1 Gokujyun lotion.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Kit Pele de Vidro acessível - rotina de 7 dias.jpg" alt="Kit Pele de Vidro acessível - rotina de 7 dias" />
-                                        <h5 class="text-colored fw-bold mt-2">Kit Pele de Vidro acessível - rotina de 7 dias.</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Kit Pele de Vidro acessível - rotina de 7 dias.webp" alt="Kit Pele de Vidro acessível - rotina de 7 dias" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Kit Pele de Vidro acessível - rotina de 7 dias.</h3>
                                         <p>
                                             Kit Pele de Vidro 7 dias - Limpeza e Luminosidade
-                                            Transforme sua pele em apenas 7 dias com o Kit Pele de Vidro 7 dias, uma rotina completa de 5 etapas de Medicube. Combina limpeza, esfoliação, hidratação, colágeno e reparo noturno para uma pele firme, lisa e radiante.
+                                            Uma rotina completa de 5 etapas de Medicube. Combina limpeza, esfoliação, hidratação, colágeno e reparo noturno para uma pele firme, lisa e radiante.
+                                        </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/limpeza/Principia Kit Antiacne Avançado.jpg" alt="Principia Kit Antiacne Avançado"/>
-                                        <h5 class="text-colored fw-bold mt-2">Principia Kit Antiacne Avançado</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/limpeza/Principia Kit Antiacne Avançado.webp" alt="Principia Kit Antiacne Avançado" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Principia Kit Antiacne Avançado</h3>
                                         <p>
                                             Kit Antiacne Avançado com 5 produtos: um gel de limpeza com mix de tensoativos + salicílico + glicerina, um sérum com mix de 4 ativos, um sérum de composição de ácidos hialurônicos + vit.B5, um tônico de ácido lático + ácido salicílico e um protetor solar fluído FPS 60 + niacinamida, ação antioleosidade, toque seco e com eficácia contra raios UVA e UVB, luz visível e azul.
                                         </p>
@@ -296,43 +319,43 @@
                             <div class="tab-pane" id="cremes-faciais">
                                 <div class="row">
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Creme hidratante antisinais ginseng e niacinamide - Beauty of joseon.webp" alt="Creme Hidratante Antissinais Ginseng + Niacinamide | Beauty of Joseon" />
-                                        <h5 class="text-colored fw-bold mt-2">Creme Hidratante Antissinais Ginseng + Niacinamide | Beauty of Joseon</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Creme hidratante antisinais ginseng e niacinamide - Beauty of joseon.webp" alt="Creme Hidratante Antissinais Ginseng + Niacinamide | Beauty of Joseon" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Creme Hidratante Antissinais Ginseng + Niacinamide | Beauty of Joseon</h3>
                                         <p>
                                             Hidratação profunda e duradoura, sua fórmula rica em ingredientes tradicionais coreanos ajuda a manter a pele hidratada, macia e confortável ao longo do dia. O ginseng é conhecido por suas propriedades antioxidantes, ajudando a revitalizar a pele e promover um aspecto mais saudável.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Dr. Althea 345 Relief Cream Hidratante Facial 50ml.webp" alt="Dr. Althea 345 Relief Cream Hidratante Facial 50ml"/>
-                                        <h5 class="text-colored fw-bold mt-2">Dr. Althea 345 Relief Cream Hidratante Facial 50ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Dr. Althea 345 Relief Cream Hidratante Facial 50ml.webp" alt="Dr. Althea 345 Relief Cream Hidratante Facial 50ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Dr. Althea 345 Relief Cream Hidratante Facial 50ml</h3>
                                         <p>
                                             O creme hidratante facial 345 Relief Cream da Dr. Althea foi pensado para uma rotina de cuidado diário com foco em conforto e equilíbrio da pele do rosto. Sua textura em creme ajuda a deixar a aplicação agradável tanto de manhã quanto à noite.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível.webp" alt="Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível" />
-                                        <h5 class="text-colored fw-bold mt-2">Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível.webp" alt="Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Dr. Althea Barrier 147 Cream Hidratante para Pele Seca e Sensível</h3>
                                         <p>
                                             O creme ajuda a fortalecer a barreira da pele e protege a pele contra agressões externas, reduzindo a perda de água e melhorando a resistência natural. Hidratação em múltiplas camadas com 7 tipos de ácido hialurônico que atua em diferentes níveis da pele para hidratação prolongada.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Avène Cleanance Aqua-Gel - Hidratante Facial 30g.webp" alt="Avène Cleanance Aqua-Gel - Hidratante Facial 30g"/>
-                                        <h5 class="text-colored fw-bold mt-2">Avène Cleanance Aqua-Gel - Hidratante Facial 30g</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Avène Cleanance Aqua-Gel - Hidratante Facial 30g.webp" alt="Avène Cleanance Aqua-Gel - Hidratante Facial 30g" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Avène Cleanance Aqua-Gel - Hidratante Facial 30g</h3>
                                         <p>
                                             O Cleanance Aqua-Gel oferece 24 horas de hidratação intensa sem obstruir os poros, garantindo mais leveza e conforto. Enriquecido com a poderosa Água Termal Avène, seu uso acalma e reequilibra o aspecto da sua pele, diminuindo a irritação e a sensibilidade.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Creme Facial Dr. Althea Aqua Marine Watery Cream.webp" alt="Creme Facial Dr. Althea Aqua Marine Watery Cream" />
-                                        <h5 class="text-colored fw-bold mt-2">Creme Facial Dr. Althea Aqua Marine Watery Cream</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Creme Facial Dr. Althea Aqua Marine Watery Cream.webp" alt="Creme Facial Dr. Althea Aqua Marine Watery Cream" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Creme Facial Dr. Althea Aqua Marine Watery Cream</h3>
                                         <p>
                                             Hidratação leve que dura o dia todo, feita de água de bambu e ácido hialurônico. Auxilia na retenção da hidratação sem deixar sensação pesada. Com efeito calmante para a pele, composta de pantenol e ativos hidratantes, ajuda a fortalecer a barreira de hidratação e suavizar a pele.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/creme-facial/Creme Clareador Celimax.webp" alt="Creme Clareador Celimax Pore Dark Spot Brightening Cream 35ml"/>
-                                        <h5 class="text-colored fw-bold mt-2">Creme Clareador Celimax Pore Dark Spot Brightening Cream 35ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/creme-facial/Creme Clareador Celimax.webp" alt="Creme Clareador Celimax Pore Dark Spot Brightening Cream 35ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Creme Clareador Celimax Pore Dark Spot Brightening Cream 35ml</h3>
                                         <p>
                                             O Pore+Dark Spot Brightening Cream da celimax é um creme facial coreano de uso diário, que ajuda a uniformizar o tom da pele, melhorar a aparência de áreas escurecidas e suavizar poros visíveis, enquanto mantém a hidratação ao longo do dia.
                                         </p>
@@ -342,29 +365,29 @@
                             <div class="tab-pane" id="clareador">
                                 <div class="row">
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/manchas/Serum facial.webp" alt="Eucerin Anti-Pigment Dual - Sérum Facial Antimanchas e Antissinais 30ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Eucerin Anti-Pigment Dual - Sérum Facial Antimanchas e Antissinais 30ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/manchas/Serum facial.webp" alt="Eucerin Anti-Pigment Dual - Sérum Facial Antimanchas e Antissinais 30ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Eucerin Anti-Pigment Dual - Sérum Facial Antimanchas e Antissinais 30ml</h3>
                                         <p>
                                             Sérum facial para todos os tipos de pele. Eucerin Anti-Pigment Dual Serum reduz as marcas hiperpigmentadas do rosto, mantendo o tom uniforme.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/manchas/serum-la-roche-posay-mela-b3--3-.webp" alt="La Roche-Posay MelaB3 - Sérum Facial Clareador 15ml" />
-                                        <h5 class="text-colored fw-bold mt-2">La Roche-Posay MelaB3 - Sérum Facial Clareador 15ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/manchas/serum-la-roche-posay-mela-b3--3-.webp" alt="La Roche-Posay MelaB3 - Sérum Facial Clareador 15ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">La Roche-Posay MelaB3 - Sérum Facial Clareador 15ml</h3>
                                         <p>
-                                            Sérum facial antimanchas para todos os tipos e tons de pele, incluindo oleosas. La Roche-Posay Mela B3 combina 18 anos de pesquisa dermatológica em uma fórmula inovadora, capaz de corrigir e prevenir manchas como nunca antes.
+                                            Sérum facial antimanchas para todos os tipos e tons de pele, incluindo oleosas. La Roche-Posay Mela B3 combina 18 anos de pesquisa dermatológica em uma fórmula inovadora.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/manchas/serum-concentrado-bioderma-pigmentbio-c-concentrate--1-.webp" alt="Bioderma Pigmentbio C-Concentrate - Sérum Concentrado Uniformizador 15ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Bioderma Pigmentbio C-Concentrate - Sérum Concentrado Uniformizador 15ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/manchas/serum-concentrado-bioderma-pigmentbio-c-concentrate--1-.webp" alt="Bioderma Pigmentbio C-Concentrate - Sérum Concentrado Uniformizador 15ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Bioderma Pigmentbio C-Concentrate - Sérum Concentrado Uniformizador 15ml</h3>
                                         <p>
-                                            Sérum antioxidante e uniformizador para todos os tipos de pele. Bioderma Pigmentbio C-Concentrate combate a formação de áreas escuras, elimina manchas já estabelecidas e acelera a renovação celular, protegendo do aparecimento de novas, enquanto restaura o brilho da pele.
+                                            Sérum antioxidante e uniformizador para todos os tipos de pele. Bioderma Pigmentbio C-Concentrate combate a formação de áreas escuras e acelera a renovação celular, protegendo do aparecimento de novas, enquanto restaura o brilho da pele.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/manchas/7908615000244_01.webp" alt="La Roche-Posay Cicaplast Baume B5 - Creme Hidratante 40ml" />
-                                        <h5 class="text-colored fw-bold mt-2">La Roche-Posay Cicaplast Baume B5 - Creme Hidratante 40ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/manchas/7908615000244_01.webp" alt="La Roche-Posay Cicaplast Baume B5 - Creme Hidratante 40ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">La Roche-Posay Cicaplast Baume B5 - Creme Hidratante 40ml</h3>
                                         <p>
                                             Creme hidratante para peles ressecadas e sensibilizadas. La Roche-Posay Cicaplast Baume B5 repara a pele do corpo, mãos, pés e lábios do ressecamento, irritações, assaduras e queimaduras leves.
                                         </p>
@@ -374,31 +397,31 @@
                             <div class="tab-pane" id="couro-cabeludo">
                                 <div class="row">
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/couro-cabeludo/Ampola Capilar Lilyeve.webp" alt="Ampola Capilar Lilyeve Scalp:Turn Cica Pdrn Brush 100ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Ampola Capilar Lilyeve Scalp:Turn Cica Pdrn Brush 100ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/couro-cabeludo/Ampola Capilar Lilyeve.webp" alt="Ampola Capilar Lilyeve Scalp:Turn Cica Pdrn Brush 100ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Ampola Capilar Lilyeve Scalp:Turn Cica Pdrn Brush 100ml</h3>
                                         <p>
-                                            A Lilyeve Scalp:Turn Cica Pdrn Brush é uma ampola capilar de alta performance, desenvolvida com a tecnologia avançada da K-Beauty para transformar a saúde do seu couro cabeludo. Este tratamento intensivo foca na regeneração da barreira cutânea da cabeça, combatendo a queda capilar de origem inflamatória e controlando a descamação de forma eficaz e duradoura.
+                                            A Lilyeve Scalp:Turn Cica Pdrn Brush é uma ampola capilar de alta performance, desenvolvida com a tecnologia avançada da K-Beauty para transformar a saúde do seu couro cabeludo. Este tratamento intensivo foca na regeneração da barreira cutânea da cabeça, combatendo a queda capilar de origem inflamatória e controlando a descamação.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/couro-cabeludo/Sérum Capilar Lilyeve.webp" alt="Sérum Capilar Lilyeve Growturn Brush Ampoule 100Ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Sérum Capilar Lilyeve Growturn Brush Ampoule 100Ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/couro-cabeludo/Sérum Capilar Lilyeve.webp" alt="Sérum Capilar Lilyeve Growturn Brush Ampoule 100Ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Sérum Capilar Lilyeve Growturn Brush Ampoule 100Ml</h3>
                                         <p>
                                             Tratamento para couro cabeludo com BioExo-Water patenteada: Nossa fórmula exclusiva penetra profundamente nas raízes do cabelo, reduzindo a inflamação para aliviar a coceira no couro cabeludo enquanto nutre e hidrata para uma saúde ideal do couro cabeludo.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/couro-cabeludo/Mantecorp Skincare.webp" alt="Loção Fortalecedora Mantecorp Skincare Antiqueda Pielus Forte 120ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Loção Fortalecedora Mantecorp Skincare Antiqueda Pielus Forte 120ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/couro-cabeludo/Mantecorp Skincare.webp" alt="Loção Fortalecedora Mantecorp Skincare Antiqueda Pielus Forte 120ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Loção Fortalecedora Mantecorp Skincare Antiqueda Pielus Forte 120ml</h3>
                                         <p>
                                             A Loção Fortalecedora Mantecorp Skincare Antiqueda Pielus Forte é uma solução inovadora desenvolvida para combater a queda capilar de forma eficaz. Este produto atua diretamente no couro cabeludo, estimulando o crescimento saudável dos fios enquanto nutre e fortalece as raízes.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/couro-cabeludo/Keune Scalp Sensitive.webp" alt="Keune Scalp Sensitive - Sérum Capilar 50ml" />
-                                        <h5 class="text-colored fw-bold mt-2">Keune Scalp Sensitive - Sérum Capilar 50ml</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/couro-cabeludo/Keune Scalp Sensitive.webp" alt="Keune Scalp Sensitive - Sérum Capilar 50ml" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Keune Scalp Sensitive - Sérum Capilar 50ml</h3>
                                         <p>
-                                            O Sérum Capilar Keune Scalp Sensitive é o cuidado intensivo de "primeiros socorros" para o couro cabeludo. Com uma fórmula de textura ultraleve e rápida absorção, este sérum sem enxágue foi desenhado para atuar diretamente na raiz do problema, acalmando instantaneamente áreas irritadas e criando um escudo invisível de proteção. É o aliado ideal para quem sofre com picos de sensibilidade, descamação ou desconforto após processos químicos.
+                                            O Sérum Capilar Keune Scalp Sensitive é o cuidado intensivo de "primeiros socorros" para o couro cabeludo. Com uma fórmula de textura ultraleve e rápida absorção, este sérum sem enxágue foi desenhado para atuar diretamente na raiz do problema, acalmando áreas irritadas e criando um escudo invisível de proteção. É o aliado ideal para quem sofre com picos de sensibilidade, descamação ou desconforto após processos químicos.
                                         </p>
                                     </div>
                                 </div>
@@ -406,17 +429,17 @@
                             <div class="tab-pane" id="anti-idade">
                                 <div class="row">
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/antiidade/Celimax The Vita A Retinal Shot.jpg" alt="Celimax The Vita A Retinal Shot" />
-                                        <h5 class="text-colored fw-bold mt-2">Celimax The Vita A Retinal Shot</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/antiidade/Celimax The Vita A Retinal Shot.webp" alt="Celimax The Vita A Retinal Shot" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Celimax The Vita A Retinal Shot</h3>
                                         <p>
                                             Booster facial. Celimax The Vita A Retinal Shot renova, firma e suaviza a pele, estimulando a renovação celular e melhorando a textura.
                                         </p>
                                     </div>
                                     <div class="col-12 col-md-6 col-xl-3">
-                                        <img class="d-block w-100" src="images/produtos/antiidade/Numbuzin 9-Nad-retinol Creme Para Os Olhos Anti Rugas.webp" alt="Numbuzin 9+ Nad +retinol Creme Para Os Olhos Anti Rugas" />
-                                        <h5 class="text-colored fw-bold mt-2">Numbuzin 9+ Nad +retinol Creme Para Os Olhos Anti Rugas</h5>
+                                        <img class="d-block w-100" src="images-webp/produtos/antiidade/Numbuzin 9-Nad-retinol Creme Para Os Olhos Anti Rugas.webp" alt="Numbuzin 9+ Nad +retinol Creme Para Os Olhos Anti Rugas" loading="lazy"/>
+                                        <h3 class="h5 text-colored fw-bold mt-2">Numbuzin 9+ Nad +retinol Creme Para Os Olhos Anti Rugas</h3>
                                         <p>
-                                            Efeito preenchedor, firmeza e olhar descansado em dose precisa.O NUMBUZIN No.9 Creme para Olhos Volumizador NAD + Retinol (10ml) é um tratamento intensivo de alta precisão desenvolvido para revitalizar a área delicada dos olhos.
+                                            Efeito preenchedor, firmeza e olhar descansado em dose precisa. O NUMBUZIN No.9 Creme para Olhos Volumizador NAD + Retinol (10ml) é um tratamento intensivo de alta precisão desenvolvido para revitalizar a área delicada dos olhos.
                                         </p>
                                     </div>
                                 </div>
@@ -429,27 +452,39 @@
         <section id="fale-conosco" class="pt-5 pb-5">
             <div class="container">
                 <div class="row">
-                    <h2 class="section-title text-center"><span class="text-colored">Fale conosco</span></h2>
+                    <h2 class="section-title text-center">
+                        <span class="text-colored">Fale conosco</span>
+                    </h2>
+                    <p class="text-center mb-4">
+                        Tem dúvidas sobre nossos cuidados e tratamentos?
+                        Conheça nossa proposta de atendimento por meio
+                        deste formulário demonstrativo.
+                    </p>
                 </div>
                 <div class="row">
                     <div class="col-md-7 mb-5">
                         <form>
                             <div class="mb-3">
                                 <label for="nome" class="form-label fw-bold text-colored">Seu nome</label>
-                                <input type="text" id="nome" class="form-control" required>
+                                <input type="text" id="nome" name="nome" class="form-control" autocomplete="name" required>
                             </div>
                             <div class="mb-3">
                                 <label for="email" class="form-label fw-bold text-colored">Seu e-mail</label>
-                                <input type="email" id="email" class="form-control" required>
+                                <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
                             </div>
                             <div class="mb-3">
                                 <label for="telefone" class="form-label fw-bold text-colored">Seu telefone (opcional)</label>
-                                <input type="tel" id="telefone" class="form-control">
+                                <input type="tel" id="telefone" name="telefone" class="form-control" autocomplete="tel">
                             </div>
                             <div class="mb-3">
                                 <label for="mensagem" class="form-label fw-bold text-colored">Sua mensagem</label>
-                                <textarea class="form-control" id="mensagem" required></textarea>
+                                <textarea class="form-control" id="mensagem" name="mensagem" required></textarea>
                             </div>
+                            <p class="small text-muted">
+                                Formulário demonstrativo de um projeto educacional.
+                                Não informe dados pessoais reais ou informações
+                                médicas.
+                            </p>
                             <button type="submit" class="btn fw-bold">Enviar</button>
                         </form>
                     </div>
@@ -461,24 +496,38 @@
                             </h3>
                             <ul class="social-links">
                                 <li class="fs-5">
-                                    <a href="#">
-                                        <i class="bi bi-facebook text-colored"></i>
-                                    </a>
+                                    <span aria-label="Facebook (demonstrativo)" role="img">
+                                        <i class="bi bi-facebook text-colored" aria-hidden="true"></i>
+                                    </span>
                                 </li>
                                 <li class="fs-5 ms-1 me-1">
-                                    <a href="#">
-                                        <i class="bi bi-instagram text-colored"></i>
-                                    </a>
+                                    <span aria-label="Instagram (demonstrativo)" role="img">
+                                        <i class="bi bi-instagram text-colored" aria-hidden="true"></i>
+                                    </span>
                                 </li>
                                 <li class="fs-5">
-                                    <a href="#">
-                                        <i class="bi bi-whatsapp text-colored"></i>
-                                    </a>
+                                    <span aria-label="WhatsApp (demonstrativo)" role="img">
+                                        <i class="bi bi-whatsapp text-colored" aria-hidden="true"></i>
+                                    </span>
                                 </li>
                             </ul>
+                            <p class="small text-muted">
+                                Canais de comunicação meramente ilustrativos.
+                            </p>
                         </div>
                         <div class="mapa">
-                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7684.64734950759!2d-38.94790080459811!3d-15.627743209535655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x737432229acf939%3A0xe2f207615b7bae1a!2sMakaira%20Beach%20Resort!5e0!3m2!1spt-BR!2sbr!4v1768912836245!5m2!1spt-BR!2sbr" width="100%" height="450px" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            <button type="button" id="carregar-mapa" class="btn btn-mapa">
+                                <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                                Visualizar mapa
+                            </button>
+                            <iframe
+                                id="google-mapa"
+                                data-src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4090.377991063465!2d-43.94576813434602!3d-19.928906756773046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1795794587734!5m2!1spt-BR!2sbr"
+                                title="Mapa ilustrativo da localização da clínica"
+                                allowfullscreen
+                                referrerpolicy="no-referrer-when-downgrade"
+                                hidden>
+                            </iframe>
                         </div>
                         <div class="row mt-4">
                             <h3 class="section-title fs-4 text-colored">
@@ -486,35 +535,55 @@
                                 Endereço
                             </h3>
                             <p>
-                                Rua Santa Cristina nº 145, Bairro Belvedere - Belo Horizonte - MG
+                                Belo Horizonte - MG, Brasil.
+                                <br>
+                                Localização meramente ilustrativa.
                             </p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    </div>
+    </main>
 
     <footer>
         <div class="container">
             <p>
-                &copy; 2026 Lumiè, clínica de dermatologia. Todos os direitos reservados.
+                © 2026 Patrícia Cruz. Lumiè | 
+                Clínica fictícia desenvolvida para fins educacionais.
             </p>
             <ul>
                 <li>
-                    <a href="http://www.linkedin.com/in/pattríciacruz">
-                        <i class="bi bi-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/pattríciacruz"
+                        aria-label="LinkedIn da desenvolvedora"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i>
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/p1Helena">
-                        <i class="bi bi-github"></i>
+                    <a href="https://github.com/p1Helena"
+                        aria-label="GitHub da desenvolvedora"
+                        target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-github" aria-hidden="true"></i>
                     </a>
                 </li>
             </ul>
         </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap -->
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- jQuery Mask -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+
+    <!-- jQuery Validation -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.21.0/jquery.validate.min.js"></script>
+
+    <!-- JavaScript -->
+    <script defer src="./main.js"></script>
 </body>
 </html>
